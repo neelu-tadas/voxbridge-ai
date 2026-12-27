@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxBridge AI — Multilingual Communication Platform</title>
+    <link rel="stylesheet" href="css/styles.css?v=20261227d">
+</head>
+<body>
+    <!-- Public Home / Landing Page (Figure 8.3 visual reference) -->
+    <div id="home-view" class="home-screen">
+        <div class="home-ambient" aria-hidden="true">
+            <span class="ambient-orb orb-cyan"></span>
+            <span class="ambient-orb orb-purple"></span>
+            <span class="ambient-orb orb-blue"></span>
+            <span class="home-stars"></span>
+        </div>
+
+        <!-- Sticky Navigation Header -->
+        <header class="home-header">
+            <div class="home-container home-nav-inner">
+                <a href="#home-hero" class="home-brand" aria-label="VoxBridge AI Home">
+                    <span class="home-brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="14" cy="14" r="10"/>
+                            <path d="M4 14h20"/>
+                            <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                        </svg>
+                    </span>
+                    <span class="home-brand-text">VoxBridge <span>AI</span></span>
+                </a>
+
+                <nav id="home-nav" class="home-nav-links" aria-label="Primary navigation">
+                    <a href="#home-hero" class="home-nav-link">Home</a>
+                    <a href="features.html" class="home-nav-link">Features</a>
+                    <a href="about.html" class="home-nav-link">About</a>
+                    <div class="home-nav-actions-mobile">
+                        <button class="home-btn home-btn-ghost home-login-trigger" type="button">Login</button>
+                        <button class="home-btn home-btn-gradient home-register-trigger" type="button">Register</button>
+                    </div>
+                </nav>
+
+                <div class="home-nav-actions">
+                    <button id="home-login-btn" class="home-btn home-btn-ghost home-login-trigger" type="button">Login</button>
+                    <button id="home-register-btn" class="home-btn home-btn-gradient home-register-trigger" type="button">Register</button>
+                </div>
+
+                <button id="home-menu-toggle" class="home-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="home-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <main class="home-main">
+            <!-- Hero Section -->
+            <section id="home-hero" class="home-hero">
+                <div class="home-container home-hero-grid">
+                    <div class="home-hero-copy">
+                        <span class="home-badge">
+                            <span class="home-badge-dot" aria-hidden="true"></span>
+                            REAL-TIME MULTILINGUAL AI
+                        </span>
+
+                        <h1 class="home-title">
+                            Break <span class="home-highlight">Language</span><br>Barriers.
+                        </h1>
+
+                        <p class="home-description">
+                            VoxBridge AI connects people across languages through text, voice and image translation.
+                            Speak naturally, understand instantly, and communicate without language barriers.
+                        </p>
+
+                        <div class="home-hero-ctas">
+                            <button id="home-get-started-btn" class="home-btn home-btn-gradient home-btn-lg home-register-trigger" type="button">
+                                Get Started
+                                <span aria-hidden="true">&rarr;</span>
+                            </button>
+                            <button id="home-have-account-btn" class="home-btn home-btn-outline home-btn-lg home-login-trigger" type="button">
+                                I already have an account
+                            </button>
+                        </div>
+
+                        <div class="home-metrics" aria-label="Platform highlights">
+                            <div class="home-metric">
+                                <span class="home-metric-value">30</span>
+                                <span class="home-metric-label">Supported Languages</span>
+                            </div>
+                            <div class="home-metric-divider" aria-hidden="true"></div>
+                            <div class="home-metric">
+                                <span class="home-metric-value">3</span>
+                                <span class="home-metric-label">Translation Modes</span>
+                            </div>
+                            <div class="home-metric-divider" aria-hidden="true"></div>
+                            <div class="home-metric">
+                                <span class="home-metric-value">AI</span>
+                                <span class="home-metric-label">Powered Translation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Glowing 3D-style Globe Illustration & Floating Language Bubbles -->
+                    <div class="home-hero-visual" aria-label="Glowing multilingual globe illustration">
+                        <div class="globe-stage">
+                            <div class="globe-glow-ring" aria-hidden="true"></div>
+                            <div class="globe-orbit orbit-one" aria-hidden="true"><span class="orbit-node"></span></div>
+                            <div class="globe-orbit orbit-two" aria-hidden="true"><span class="orbit-node node-purple"></span></div>
+
+                            <div class="globe-sphere" aria-hidden="true">
+                                <canvas id="hero-globe-canvas" class="globe-canvas"></canvas>
+                            </div>
+
+                            <!-- Floating Multilingual Speech Bubbles -->
+                            <div class="speech-bubble bubble-en">English</div>
+                            <div class="speech-bubble bubble-hi">हिन्दी</div>
+                            <div class="speech-bubble bubble-kn">ಕನ್ನಡ</div>
+                            <div class="speech-bubble bubble-es">Español</div>
+                            <div class="speech-bubble bubble-fr">Français</div>
+                            <div class="speech-bubble bubble-ja">日本語</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Capabilities Overview -->
+            <section class="home-section home-section-alt" aria-labelledby="home-caps-heading">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">CORE CAPABILITIES</span>
+                        <h2 id="home-caps-heading">One Platform. Three Translation Modes.</h2>
+                        <p>Built for clear communication across written text, spoken audio, and printed English images &mdash; backed by local NLLB-200 inference.</p>
+                    </div>
+
+                    <div class="home-features-grid">
+                        <article class="home-card">
+                            <div class="home-card-icon icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 7V5h16v2"/>
+                                    <path d="M9 20h6"/>
+                                    <path d="M12 5v15"/>
+                                </svg>
+                            </div>
+                            <h3>Text Translation</h3>
+                            <p>Sentence-level CPU translation across 30 verified languages with paragraph preservation, swap, copy, and audio playback.</p>
+                        </article>
+
+                        <article class="home-card">
+                            <div class="home-card-icon icon-blue" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="9" y="3" width="6" height="11" rx="3"/>
+                                    <path d="M5 11a7 7 0 0 0 14 0"/>
+                                    <line x1="12" y1="18" x2="12" y2="21"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                </svg>
+                            </div>
+                            <h3>Voice Translation</h3>
+                            <p>Sequential browser speech recognition, editable transcript review, NLLB-200 translation, and spoken output playback.</p>
+                        </article>
+
+                        <article class="home-card">
+                            <div class="home-card-icon icon-purple" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"/>
+                                    <circle cx="8.5" cy="9.5" r="1.5"/>
+                                    <path d="M21 15l-5-5-6 6-2-2-5 5"/>
+                                </svg>
+                            </div>
+                            <h3>Image OCR Translation</h3>
+                            <p>Upload PNG, JPEG, WEBP, BMP, or TIFF images to extract English text in memory using Tesseract OCR and translate it.</p>
+                        </article>
+                    </div>
+
+                    <div class="home-section-link-row">
+                        <a href="features.html" class="home-text-link">Explore all 6 platform modules <span aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works -->
+            <section class="home-section" aria-labelledby="home-how-heading">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">HOW IT WORKS</span>
+                        <h2 id="home-how-heading">Simple, Secure, Three-Step Workflow</h2>
+                        <p>From language choice to private saved history, every step stays fast and transparent.</p>
+                    </div>
+
+                    <div class="home-steps-grid">
+                        <article class="home-step-card">
+                            <span class="home-step-num">01</span>
+                            <h3>Choose Your Languages</h3>
+                            <p>Pick a source and target language from 15 Indian and 15 Foreign languages with SVG flags and live search.</p>
+                        </article>
+                        <article class="home-step-card">
+                            <span class="home-step-num">02</span>
+                            <h3>Type, Speak, or Upload</h3>
+                            <p>Enter text, use browser speech recognition, or upload an English text image for in-memory Tesseract OCR.</p>
+                        </article>
+                        <article class="home-step-card">
+                            <span class="home-step-num">03</span>
+                            <h3>Translate &amp; Save Privately</h3>
+                            <p>Receive real NLLB-200 translations, copy or listen to results, and manage your isolated MySQL history.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Language Coverage Section -->
+            <section id="home-languages" class="home-section home-section-alt">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">VERIFIED LANGUAGE COVERAGE</span>
+                        <h2>30 Languages Ready for Translation</h2>
+                        <p>Every supported language code is verified against the locally cached Facebook NLLB-200 Distilled 600M tokenizer.</p>
+                    </div>
+
+                    <div class="home-coverage-grid">
+                        <div class="home-coverage-card">
+                            <div class="coverage-count">15</div>
+                            <h3>Indian Languages</h3>
+                            <ul class="coverage-pill-list" aria-label="Supported Indian languages">
+                                <li class="coverage-pill">Kannada</li>
+                                <li class="coverage-pill">Hindi</li>
+                                <li class="coverage-pill">Telugu</li>
+                                <li class="coverage-pill">Tamil</li>
+                                <li class="coverage-pill">Malayalam</li>
+                                <li class="coverage-pill">Marathi</li>
+                                <li class="coverage-pill">Bengali</li>
+                                <li class="coverage-pill">Gujarati</li>
+                                <li class="coverage-pill">Punjabi</li>
+                                <li class="coverage-pill">Urdu</li>
+                                <li class="coverage-pill">Assamese</li>
+                                <li class="coverage-pill">Odia</li>
+                                <li class="coverage-pill">Kashmiri</li>
+                                <li class="coverage-pill">Manipuri</li>
+                                <li class="coverage-pill">Maithili</li>
+                            </ul>
+                        </div>
+                        <div class="home-coverage-card">
+                            <div class="coverage-count purple">15</div>
+                            <h3>Foreign Languages</h3>
+                            <ul class="coverage-pill-list foreign" aria-label="Supported Foreign languages">
+                                <li class="coverage-pill">English</li>
+                                <li class="coverage-pill">Spanish</li>
+                                <li class="coverage-pill">French</li>
+                                <li class="coverage-pill">German</li>
+                                <li class="coverage-pill">Arabic</li>
+                                <li class="coverage-pill">Chinese</li>
+                                <li class="coverage-pill">Japanese</li>
+                                <li class="coverage-pill">Korean</li>
+                                <li class="coverage-pill">Portuguese</li>
+                                <li class="coverage-pill">Russian</li>
+                                <li class="coverage-pill">Italian</li>
+                                <li class="coverage-pill">Dutch</li>
+                                <li class="coverage-pill">Turkish</li>
+                                <li class="coverage-pill">Indonesian</li>
+                                <li class="coverage-pill">Thai</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="home-coverage-cta">
+                        <button id="home-explore-langs-btn" class="home-btn home-btn-gradient home-btn-lg home-register-trigger" type="button">
+                            Create Account to Select Languages &rarr;
+                        </button>
+                        <p class="home-muted-note">Sign in or register to open the full interactive Language Selection page with SVG country flags.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technology Overview -->
+            <section class="home-section" aria-labelledby="home-tech-heading">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">TECHNOLOGY OVERVIEW</span>
+                        <h2 id="home-tech-heading">Powered by Real, Local Full-Stack Engineering</h2>
+                        <p>Zero mock translations and zero paid translation APIs &mdash; every layer runs locally on a modern open stack.</p>
+                    </div>
+
+                    <div class="home-tech-strip">
+                        <div class="stack-item">
+                            <span class="stack-tag">Frontend</span>
+                            <strong>HTML5, CSS3 &amp; Vanilla JS</strong>
+                            <span>Responsive UI &amp; Web Speech API</span>
+                        </div>
+                        <div class="stack-item">
+                            <span class="stack-tag">Backend</span>
+                            <strong>Java 21 &amp; Spring Boot 3.4.5</strong>
+                            <span>Spring Security, JWT &amp; Data JPA</span>
+                        </div>
+                        <div class="stack-item">
+                            <span class="stack-tag">AI Microservice</span>
+                            <strong>Python 3.12 &amp; Flask</strong>
+                            <span>Internal NLLB-200 &amp; OCR API</span>
+                        </div>
+                        <div class="stack-item">
+                            <span class="stack-tag">Translation Model</span>
+                            <strong>NLLB-200 Distilled 600M</strong>
+                            <span>Cached local CPU inference</span>
+                        </div>
+                        <div class="stack-item">
+                            <span class="stack-tag">Image OCR</span>
+                            <strong>Tesseract OCR &amp; Pillow</strong>
+                            <span>English (<code>eng</code>) installed locally</span>
+                        </div>
+                        <div class="stack-item">
+                            <span class="stack-tag">Database</span>
+                            <strong>MySQL 8 (utf8mb4)</strong>
+                            <span>User-isolated translation history</span>
+                        </div>
+                    </div>
+
+                    <div class="home-section-link-row">
+                        <a href="about.html" class="home-text-link">Read the architecture &amp; limitations <span aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final Call to Action -->
+            <section class="home-section home-section-alt">
+                <div class="home-container">
+                    <div class="features-cta-card">
+                        <div>
+                            <span class="home-eyebrow">GET STARTED</span>
+                            <h2>Start Communicating Across 30 Languages</h2>
+                            <p>Create your account or sign in to access the translation workspace, voice workflow, image OCR, and private history.</p>
+                        </div>
+                        <div class="features-cta-actions">
+                            <button class="home-btn home-btn-gradient home-btn-lg home-register-trigger" type="button">Create Account &rarr;</button>
+                            <button class="home-btn home-btn-outline home-btn-lg home-login-trigger" type="button">Sign In</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="home-footer">
+            <div class="home-container home-footer-inner">
+                <div class="home-footer-brand">
+                    <div class="home-brand">
+                        <span class="home-brand-mark small" aria-hidden="true">
+                            <svg viewBox="0 0 28 28" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <circle cx="14" cy="14" r="10"/>
+                                <path d="M4 14h20"/>
+                                <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                            </svg>
+                        </span>
+                        <span class="home-brand-text">VoxBridge <span>AI</span></span>
+                    </div>
+                    <p>MCA Academic Project &mdash; Real-Time Multilanguage Speech-to-Speech Communication System.</p>
+                </div>
+
+                <div class="home-footer-links">
+                    <a href="#home-hero">Home</a>
+                    <a href="features.html">Features</a>
+                    <a href="#home-languages">Languages</a>
+                    <a href="about.html">About</a>
+                    <button class="home-footer-btn home-login-trigger" type="button">Login</button>
+                    <button class="home-footer-btn home-register-trigger" type="button">Register</button>
+                </div>
+            </div>
+            <div class="home-container home-footer-bottom">
+                <span>VoxBridge AI &middot; Local NLLB-200 + Spring Boot + Flask + MySQL 8</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Authentication View -->
+    <section id="auth-view" class="auth-screen hidden">
+        <div class="home-ambient" aria-hidden="true">
+            <span class="ambient-orb orb-cyan"></span>
+            <span class="ambient-orb orb-purple"></span>
+            <span class="ambient-orb orb-blue"></span>
+            <span class="home-stars"></span>
+        </div>
+
+        <div class="home-container home-hero-grid auth-layout">
+            <div class="auth-container">
+                <button id="auth-back-home-btn" class="auth-back-link" type="button">&larr; Back to Home</button>
+                <div class="auth-brand">
+                    <div class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="14" cy="14" r="10"/>
+                            <path d="M4 14h20"/>
+                            <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1>VoxBridge <span>AI</span></h1>
+                        <p class="subtitle">Multilanguage Text, Voice &amp; Image OCR Translation</p>
+                    </div>
+                </div>
+
+                <div class="auth-card card">
+                    <div class="auth-tabs" role="tablist" aria-label="Authentication options">
+                        <button id="tab-login" class="auth-tab active" role="tab" aria-selected="true" aria-controls="login-form" tabindex="0" type="button">Sign In</button>
+                        <button id="tab-register" class="auth-tab" role="tab" aria-selected="false" aria-controls="register-form" tabindex="-1" type="button">Create Account</button>
+                    </div>
+
+                    <div id="auth-alert" class="alert hidden" role="alert"></div>
+
+                    <!-- Login Form -->
+                    <form id="login-form" class="auth-form" role="tabpanel" aria-labelledby="tab-login" novalidate>
+                        <div class="auth-form-heading">
+                            <h2>Welcome Back</h2>
+                            <p>Sign in to access text, voice, and image OCR translation across 30 languages.</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input id="login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                            <p id="login-email-error" class="field-error hidden" role="alert"></p>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <div class="password-field">
+                                <input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                                <button class="password-toggle" type="button" data-target="login-password" aria-label="Show password" aria-pressed="false">
+                                    <svg class="icon-eye" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                                        <circle cx="12" cy="12" r="3"/>
+                                    </svg>
+                                    <svg class="icon-eye-off hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-7 0-11-7-11-7a21.77 21.77 0 0 1 5.06-5.94"/>
+                                        <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 7 11 7a21.8 21.8 0 0 1-2.16 3.19"/>
+                                        <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/>
+                                        <line x1="1" y1="1" x2="23" y2="23"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <p id="login-password-error" class="field-error hidden" role="alert"></p>
+                        </div>
+                        <button id="login-submit" class="btn btn-primary btn-full auth-submit-btn" type="submit">Sign In</button>
+                        <p class="auth-switch-text">
+                            Don't have an account?
+                            <button class="auth-switch-link" type="button" data-auth-switch="register">Create Account</button>
+                        </p>
+                    </form>
+
+                    <!-- Register Form -->
+                    <form id="register-form" class="auth-form hidden" role="tabpanel" aria-labelledby="tab-register" novalidate>
+                        <div class="auth-form-heading">
+                            <h2>Create Your Account</h2>
+                            <p>Register to choose your languages, translate seamlessly, and save your private history.</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-name">Full Name</label>
+                            <input id="register-name" type="text" autocomplete="name" placeholder="Your full name" required minlength="2" maxlength="100">
+                            <p id="register-name-error" class="field-error hidden" role="alert"></p>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-email">Email Address</label>
+                            <input id="register-email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="191">
+                            <p id="register-email-error" class="field-error hidden" role="alert"></p>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-password">Password</label>
+                            <div class="password-field">
+                                <input id="register-password" type="password" autocomplete="new-password" placeholder="Create a strong password" required minlength="8" maxlength="72" aria-describedby="register-password-hint">
+                                <button class="password-toggle" type="button" data-target="register-password" aria-label="Show password" aria-pressed="false">
+                                    <svg class="icon-eye" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                                        <circle cx="12" cy="12" r="3"/>
+                                    </svg>
+                                    <svg class="icon-eye-off hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-7 0-11-7-11-7a21.77 21.77 0 0 1 5.06-5.94"/>
+                                        <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 7 11 7a21.8 21.8 0 0 1-2.16 3.19"/>
+                                        <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/>
+                                        <line x1="1" y1="1" x2="23" y2="23"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <p id="register-password-hint" class="field-hint">Use 8 to 72 characters.</p>
+                            <p id="register-password-error" class="field-error hidden" role="alert"></p>
+                        </div>
+                        <button id="register-submit" class="btn btn-primary btn-full auth-submit-btn" type="submit">Create Account</button>
+                        <p class="auth-switch-text">
+                            Already have an account?
+                            <button class="auth-switch-link" type="button" data-auth-switch="login">Sign In</button>
+                        </p>
+                    </form>
+
+                    <p class="auth-footnote">
+                        Powered by Spring Boot, MySQL 8, Tesseract OCR &amp; NLLB-200
+                    </p>
+                </div>
+
+                <div id="auth-service-status" class="status-pill status-checking">
+                    <span class="status-dot"></span>
+                    <span id="auth-service-text">Checking backend connection...</span>
+                </div>
+            </div>
+
+            <div class="home-hero-visual subpage-hero-visual auth-visual" aria-hidden="true">
+                <div class="globe-stage">
+                    <div class="globe-glow-ring"></div>
+                    <div class="globe-orbit orbit-one"><span class="orbit-node"></span></div>
+                    <div class="globe-orbit orbit-two"><span class="orbit-node node-purple"></span></div>
+                    <div class="globe-sphere">
+                        <canvas id="auth-globe-canvas" class="globe-canvas"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Language Selection View (Figure 8.4) -->
+    <section id="language-selection-view" class="lang-select-screen hidden">
+        <div class="lang-select-shell">
+            <header class="lang-select-topbar">
+                <div class="sidebar-header">
+                    <div class="brand-mark small" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="14" cy="14" r="10"/>
+                            <path d="M4 14h20"/>
+                            <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="brand-name">VoxBridge AI</span>
+                        <span id="ls-user-greeting" class="ls-user-meta"></span>
+                    </div>
+                </div>
+                <div class="lang-topbar-actions">
+                    <button id="ls-back-btn" class="btn btn-outline btn-sm hidden" type="button">Back to Dashboard</button>
+                    <button id="ls-logout-btn" class="btn btn-outline btn-sm" type="button">Logout</button>
+                </div>
+            </header>
+
+            <div class="lang-select-header">
+                <h2>Choose Your Languages</h2>
+                <p class="muted">Select a source language and a target language from Indian or Foreign languages, then click Continue.</p>
+            </div>
+
+            <div id="ls-alert" class="alert hidden" role="alert"></div>
+
+            <!-- Selected Pair & Active Slot Bar -->
+            <div class="card ls-summary-bar">
+                <div class="ls-slots">
+                    <button id="ls-slot-source" class="ls-slot ls-slot-source active" type="button" aria-pressed="true">
+                        <span class="ls-slot-label">Source Language (From)</span>
+                        <span class="ls-slot-value">
+                            <img id="ls-source-flag" class="flag-icon hidden" alt="">
+                            <span id="ls-source-name">Select source</span>
+                        </span>
+                    </button>
+
+                    <button id="ls-swap-btn" class="btn btn-icon ls-swap-btn" type="button" title="Swap source and target languages" aria-label="Swap source and target languages">&#8646;</button>
+
+                    <button id="ls-slot-target" class="ls-slot ls-slot-target" type="button" aria-pressed="false">
+                        <span class="ls-slot-label">Target Language (To)</span>
+                        <span class="ls-slot-value">
+                            <img id="ls-target-flag" class="flag-icon hidden" alt="">
+                            <span id="ls-target-name">Select target</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="ls-summary-actions">
+                    <button id="ls-retry-btn" class="btn btn-outline hidden" type="button">Retry</button>
+                    <button id="ls-continue-btn" class="btn btn-primary ls-continue-btn" type="button" disabled>Continue &rarr;</button>
+                </div>
+            </div>
+
+            <p id="ls-picker-hint" class="ls-picker-hint">
+                Currently selecting: <strong id="ls-active-slot-label">Source Language</strong>
+            </p>
+
+            <!-- Language Search Bar -->
+            <div class="ls-search-bar">
+                <span class="ls-search-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </span>
+                <input id="ls-search-input" type="search" placeholder="Search languages by name, native script, or code..." aria-label="Search supported languages">
+                <button id="ls-search-clear-btn" class="btn btn-outline btn-sm hidden" type="button">Clear</button>
+            </div>
+
+            <!-- Section 1: Indian Languages -->
+            <div class="card ls-group-card">
+                <div class="ls-group-header">
+                    <h3>Indian Languages</h3>
+                    <span id="ls-indian-count" class="meta-text">0 languages</span>
+                </div>
+                <div id="ls-indian-grid" class="ls-grid">
+                    <p class="empty-state">Loading Indian languages...</p>
+                </div>
+            </div>
+
+            <!-- Section 2: Foreign Languages -->
+            <div class="card ls-group-card">
+                <div class="ls-group-header">
+                    <h3>Foreign Languages</h3>
+                    <span id="ls-foreign-count" class="meta-text">0 languages</span>
+                </div>
+                <div id="ls-foreign-grid" class="ls-grid">
+                    <p class="empty-state">Loading Foreign languages...</p>
+                </div>
+            </div>
+
+            <div class="ls-bottom-bar">
+                <button id="ls-continue-bottom-btn" class="btn btn-primary ls-continue-btn" type="button" disabled>Continue to Translator &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard View -->
+    <div id="dashboard-view" class="app-shell hidden">
+        <!-- Sidebar / Top Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-top-row">
+                <div class="sidebar-header">
+                    <div class="brand-mark small" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="14" cy="14" r="10"/>
+                            <path d="M4 14h20"/>
+                            <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                        </svg>
+                    </div>
+                    <span class="brand-name">VoxBridge AI</span>
+                </div>
+                <button id="dashboard-menu-toggle" class="dashboard-menu-toggle" type="button" aria-label="Toggle dashboard menu" aria-expanded="false" aria-controls="dashboard-nav-panel">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <div id="dashboard-nav-panel" class="dashboard-nav-panel">
+                <nav class="nav-menu" aria-label="Main navigation">
+                    <button class="nav-item active" data-section="text-section" type="button">
+                        <span class="nav-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 7V5h16v2"/>
+                                <path d="M9 20h6"/>
+                                <path d="M12 5v15"/>
+                            </svg>
+                        </span>
+                        <span>Text Translation</span>
+                    </button>
+                    <button class="nav-item" data-section="voice-section" type="button">
+                        <span class="nav-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="9" y="3" width="6" height="11" rx="3"/>
+                                <path d="M5 11a7 7 0 0 0 14 0"/>
+                                <line x1="12" y1="18" x2="12" y2="21"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                            </svg>
+                        </span>
+                        <span>Voice Translation</span>
+                    </button>
+                    <button class="nav-item" data-section="image-section" type="button">
+                        <span class="nav-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                                <circle cx="8.5" cy="9.5" r="1.5"/>
+                                <path d="M21 15l-5-5-6 6-2-2-5 5"/>
+                            </svg>
+                        </span>
+                        <span>Image OCR</span>
+                    </button>
+                    <button class="nav-item" data-section="history-section" type="button">
+                        <span class="nav-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                                <path d="M3 3v5h5"/>
+                                <path d="M12 7v5l3 2"/>
+                            </svg>
+                        </span>
+                        <span>History</span>
+                    </button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div id="service-status" class="status-pill status-checking compact">
+                        <span class="status-dot"></span>
+                        <span id="service-status-text">Checking services...</span>
+                    </div>
+                    <div class="user-card">
+                        <span class="user-avatar-mark" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </span>
+                        <div class="user-info">
+                            <strong id="user-name">User</strong>
+                            <span id="user-email">user@example.com</span>
+                        </div>
+                        <button id="logout-btn" class="btn btn-outline btn-sm" type="button">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h2 id="welcome-heading">Welcome back</h2>
+                    <p id="page-subtitle" class="muted">Translate text across 30 verified languages using the NLLB-200 model.</p>
+                </div>
+                <div class="topbar-actions">
+                    <button id="change-languages-btn" class="btn btn-outline btn-sm active-pair-btn" type="button" title="Change source and target languages">
+                        <img id="active-source-flag" class="flag-icon small hidden" alt="">
+                        <span id="active-pair-text">Select Languages</span>
+                        <img id="active-target-flag" class="flag-icon small hidden" alt="">
+                    </button>
+                    <button id="refresh-languages-btn" class="btn btn-outline btn-sm" type="button">Refresh Languages</button>
+                </div>
+            </header>
+
+            <!-- Global Banner for API / Language Load Errors -->
+            <div id="global-alert" class="alert hidden" role="alert"></div>
+
+            <!-- Section 1: Text Translation -->
+            <section id="text-section" class="panel-section active">
+                <div class="card">
+                    <div class="lang-toolbar">
+                        <div class="form-group inline-group">
+                            <label for="text-source-lang">Source Language</label>
+                            <select id="text-source-lang" disabled></select>
+                        </div>
+                        <button id="text-swap-btn" class="btn btn-icon" type="button" title="Swap languages" aria-label="Swap source and target languages">&#8646;</button>
+                        <div class="form-group inline-group">
+                            <label for="text-target-lang">Target Language</label>
+                            <select id="text-target-lang" disabled></select>
+                        </div>
+                    </div>
+
+                    <div class="translate-grid">
+                        <div class="io-box">
+                            <div class="io-header">
+                                <label for="text-input">Original Text</label>
+                                <span id="text-char-count" class="char-count">0 / 2000</span>
+                            </div>
+                            <textarea id="text-input" rows="7" maxlength="2000" placeholder="Enter text to translate..."></textarea>
+                            <div class="io-actions">
+                                <button id="text-translate-btn" class="btn btn-primary" type="button" disabled>Translate</button>
+                                <button id="text-clear-btn" class="btn btn-outline" type="button">Clear</button>
+                                <span class="shortcut-hint"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> to translate</span>
+                            </div>
+                        </div>
+
+                        <div class="io-box output-box">
+                            <div class="io-header">
+                                <label for="text-output">Translated Text</label>
+                                <span id="text-meta" class="meta-text"></span>
+                            </div>
+                            <textarea id="text-output" rows="7" readonly placeholder="Translation will appear here..."></textarea>
+                            <div class="io-actions">
+                                <button id="text-copy-btn" class="btn btn-outline" type="button">
+                                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                    <span>Copy</span>
+                                </button>
+                                <button id="text-speak-btn" class="btn btn-outline" type="button">
+                                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <span>Listen</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Voice Translation -->
+            <section id="voice-section" class="panel-section">
+                <div class="card">
+                    <div class="info-banner">
+                        <strong>Workflow:</strong> Browser Speech-to-Text &rarr; NLLB-200 Translation &rarr; Browser Text-to-Speech.
+                        This is sequential voice translation (not simultaneous live interpretation).
+                        <span class="info-banner-sub">Browser compatibility: Speech recognition and speech synthesis availability depends on your browser, device, and installed voices for the selected language.</span>
+                    </div>
+
+                    <div id="voice-support-warning" class="alert alert-warning hidden" role="status"></div>
+
+                    <div class="lang-toolbar">
+                        <div class="form-group inline-group">
+                            <label for="voice-source-lang">Spoken Language</label>
+                            <select id="voice-source-lang" disabled></select>
+                        </div>
+                        <button id="voice-swap-btn" class="btn btn-icon" type="button" title="Swap languages" aria-label="Swap voice languages">&#8646;</button>
+                        <div class="form-group inline-group">
+                            <label for="voice-target-lang">Target Language</label>
+                            <select id="voice-target-lang" disabled></select>
+                        </div>
+                    </div>
+
+                    <div class="voice-controls">
+                        <button id="voice-start-btn" class="btn btn-primary" type="button">
+                            <svg class="btn-icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><line x1="12" y1="18" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+                            <span>Start Listening</span>
+                        </button>
+                        <button id="voice-stop-btn" class="btn btn-danger" type="button" disabled>
+                            <svg class="btn-icon-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+                            <span>Stop</span>
+                        </button>
+                        <span id="voice-status-wrap" class="voice-status-wrap">
+                            <span id="voice-pulse-dot" class="voice-pulse-dot" aria-hidden="true"></span>
+                            <span id="voice-status" class="voice-status-text" role="status" aria-live="polite">Idle</span>
+                        </span>
+                    </div>
+
+                    <div class="translate-grid">
+                        <div class="io-box">
+                            <div class="io-header">
+                                <label for="voice-input">Recognized Speech (editable)</label>
+                                <span id="voice-char-count" class="char-count">0 / 2000</span>
+                            </div>
+                            <textarea id="voice-input" rows="6" maxlength="2000" placeholder="Click Start Listening and speak, or edit recognized text here..."></textarea>
+                            <div class="io-actions">
+                                <button id="voice-translate-btn" class="btn btn-primary" type="button" disabled>Translate Speech</button>
+                                <button id="voice-clear-btn" class="btn btn-outline" type="button">Clear</button>
+                            </div>
+                        </div>
+
+                        <div class="io-box output-box">
+                            <div class="io-header">
+                                <label for="voice-output">Translated Text</label>
+                                <span id="voice-meta" class="meta-text"></span>
+                            </div>
+                            <textarea id="voice-output" rows="6" readonly placeholder="Translated speech text will appear here..."></textarea>
+                            <div class="io-actions">
+                                <button id="voice-speak-btn" class="btn btn-primary" type="button">
+                                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <span>Speak Output</span>
+                                </button>
+                                <button id="voice-stop-speak-btn" class="btn btn-outline" type="button">Stop Audio</button>
+                                <button id="voice-copy-btn" class="btn btn-outline" type="button">
+                                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Image OCR Translation -->
+            <section id="image-section" class="panel-section">
+                <div class="card">
+                    <div class="alert alert-warning" role="note">
+                        <strong>OCR Language Notice:</strong> Image OCR currently supports <strong>English (<code>eng</code>) only</strong> because only English Tesseract language data is installed. Extracting text in other scripts requires installing additional Tesseract <code>.traineddata</code> files.
+                    </div>
+
+                    <div class="lang-toolbar">
+                        <div class="form-group inline-group">
+                            <label for="image-source-lang">Source Language</label>
+                            <select id="image-source-lang" disabled></select>
+                        </div>
+                        <div class="form-group inline-group">
+                            <label for="image-target-lang">Target Language</label>
+                            <select id="image-target-lang" disabled></select>
+                        </div>
+                    </div>
+
+                    <div class="image-upload-grid">
+                        <div class="upload-area">
+                            <label for="image-file-input" class="dropzone" id="image-dropzone">
+                                <span class="dropzone-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                </span>
+                                <span class="dropzone-title">Choose an image file</span>
+                                <span class="dropzone-subtitle">PNG, JPEG, WEBP, BMP, or TIFF (max 5 MB)</span>
+                                <input id="image-file-input" class="sr-only" type="file" accept=".png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff,image/png,image/jpeg,image/webp,image/bmp,image/tiff">
+                            </label>
+                            <div id="image-preview-wrap" class="preview-wrap hidden">
+                                <img id="image-preview" alt="Selected image preview">
+                                <div class="preview-meta">
+                                    <span id="image-file-info"></span>
+                                    <button id="image-remove-btn" class="btn btn-outline btn-sm" type="button">Remove</button>
+                                </div>
+                            </div>
+                            <div id="image-progress-status" class="progress-status hidden" role="status" aria-live="polite"></div>
+                            <div class="io-actions">
+                                <button id="image-translate-btn" class="btn btn-primary" type="button" disabled>Extract &amp; Translate</button>
+                                <button id="image-clear-btn" class="btn btn-outline" type="button">Clear</button>
+                            </div>
+                        </div>
+
+                        <div class="ocr-outputs">
+                            <div class="io-box">
+                                <div class="io-header">
+                                    <label for="image-extracted-text">Extracted OCR Text</label>
+                                    <span id="image-ocr-meta" class="meta-text"></span>
+                                </div>
+                                <textarea id="image-extracted-text" class="ocr-textarea" rows="6" readonly placeholder="Extracted image text will appear here..."></textarea>
+                            </div>
+                            <div class="io-box output-box">
+                                <div class="io-header">
+                                    <label for="image-translated-text">Translated Text</label>
+                                    <span id="image-trans-meta" class="meta-text"></span>
+                                </div>
+                                <textarea id="image-translated-text" class="ocr-textarea" rows="6" readonly placeholder="Translated text will appear here..."></textarea>
+                                <div class="io-actions">
+                                    <button id="image-copy-btn" class="btn btn-outline" type="button">
+                                        <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                        <span>Copy</span>
+                                    </button>
+                                    <button id="image-speak-btn" class="btn btn-outline" type="button">
+                                        <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                        <span>Listen</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Translation History -->
+            <section id="history-section" class="panel-section">
+                <div class="card">
+                    <div class="history-toolbar">
+                        <div class="filter-group">
+                            <label for="history-filter">Filter by type:</label>
+                            <select id="history-filter">
+                                <option value="">All Types</option>
+                                <option value="TEXT">Text</option>
+                                <option value="VOICE">Voice</option>
+                                <option value="IMAGE">Image OCR</option>
+                            </select>
+                        </div>
+                        <button id="history-refresh-btn" class="btn btn-outline btn-sm" type="button">Refresh</button>
+                    </div>
+
+                    <div id="history-list" class="history-list">
+                        <p class="empty-state">No translation history loaded yet.</p>
+                    </div>
+
+                    <div class="pagination-bar">
+                        <button id="history-prev-btn" class="btn btn-outline btn-sm" type="button" disabled>Previous</button>
+                        <span id="history-page-info" class="meta-text">Page 1 of 1</span>
+                        <button id="history-next-btn" class="btn btn-outline btn-sm" type="button" disabled>Next</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Toast Notification (global across views) -->
+    <div id="toast" class="toast toast-info hidden" role="status" aria-live="polite">
+        <span id="toast-message" class="toast-message"></span>
+        <button id="toast-close-btn" class="toast-close" type="button" aria-label="Dismiss notification">&times;</button>
+    </div>
+
+    <!-- History Detail Modal -->
+    <div id="history-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-card card">
+            <div class="modal-header">
+                <h3 id="modal-title">Translation Details</h3>
+                <button id="modal-close-btn" class="btn btn-outline btn-sm" type="button">Close</button>
+            </div>
+            <div class="modal-meta">
+                <span id="modal-type-badge" class="badge">TEXT</span>
+                <span id="modal-langs" class="meta-text"></span>
+                <span id="modal-date" class="meta-text"></span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Original Text</label>
+                    <pre id="modal-original" class="modal-text-block"></pre>
+                </div>
+                <div class="form-group">
+                    <label>Translated Text</label>
+                    <pre id="modal-translated" class="modal-text-block"></pre>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button id="modal-copy-btn" class="btn btn-outline" type="button">
+                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    <span>Copy Translation</span>
+                </button>
+                <button id="modal-speak-btn" class="btn btn-outline" type="button">
+                    <svg class="btn-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                    <span>Listen</span>
+                </button>
+                <button id="modal-delete-btn" class="btn btn-danger" type="button">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- In-App Delete Confirmation Modal -->
+    <div id="confirm-modal" class="modal hidden" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+        <div class="modal-backdrop" id="confirm-backdrop"></div>
+        <div class="modal-card confirm-modal-card card">
+            <div class="modal-header">
+                <h3 id="confirm-title">Delete Translation Record?</h3>
+            </div>
+            <p id="confirm-message" class="confirm-message">This translation record will be permanently deleted from your history. This action cannot be undone.</p>
+            <div class="modal-actions confirm-actions">
+                <button id="confirm-cancel-btn" class="btn btn-outline" type="button">Cancel</button>
+                <button id="confirm-delete-btn" class="btn btn-danger" type="button">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/voice.js"></script>
+    <script src="js/globe.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

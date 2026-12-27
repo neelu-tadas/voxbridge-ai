@@ -1,0 +1,69 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.jks
+*.p12
+
+# Java / Maven
+backend/target/
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*
+replay_pid*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Machine Learning / Hugging Face model weights (never commit large weights)
+models/
+.cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+sentencepiece.bpe.model
+
+# Uploaded / temporary runtime files
+uploads/
+tmp/
+temp/
+*.tmp
+*.log
+logs/
+
+# IDEs and Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

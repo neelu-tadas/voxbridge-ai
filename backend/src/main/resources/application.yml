@@ -1,0 +1,51 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: voxbridge-backend
+
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/voxbridge_db?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC}
+    username: ${DB_USERNAME:}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: UTC
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+app:
+  jwt:
+    # Must be provided via JWT_SECRET environment variable (minimum 32 characters).
+    secret: ${JWT_SECRET:}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+
+  translation-service:
+    url: ${TRANSLATION_SERVICE_URL:http://127.0.0.1:5001}
+    connect-timeout-ms: ${TRANSLATION_CONNECT_TIMEOUT_MS:5000}
+    read-timeout-ms: ${TRANSLATION_READ_TIMEOUT_MS:90000}
+
+  cors:
+    allowed-origins: ${ALLOWED_ORIGINS:http://localhost:5500,http://127.0.0.1:5500,http://localhost:8080,http://127.0.0.1:8080}
+
+  limits:
+    max-text-length: 2000
+    max-image-bytes: 5242880
+
+logging:
+  level:
+    com.voxbridge: INFO
+    org.springframework.security: WARN

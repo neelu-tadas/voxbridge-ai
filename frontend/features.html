@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features — VoxBridge AI</title>
+    <link rel="stylesheet" href="css/styles.css?v=20261227d">
+</head>
+<body>
+    <!-- Public Features Page (shares VoxBridge AI dark futuristic design system) -->
+    <div class="home-screen features-page">
+        <div class="home-ambient" aria-hidden="true">
+            <span class="ambient-orb orb-cyan"></span>
+            <span class="ambient-orb orb-purple"></span>
+            <span class="ambient-orb orb-blue"></span>
+            <span class="home-stars"></span>
+        </div>
+
+        <!-- Sticky Navigation Header -->
+        <header class="home-header">
+            <div class="home-container home-nav-inner">
+                <a href="index.html" class="home-brand" aria-label="VoxBridge AI Home">
+                    <span class="home-brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="14" cy="14" r="10"/>
+                            <path d="M4 14h20"/>
+                            <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                        </svg>
+                    </span>
+                    <span class="home-brand-text">VoxBridge <span>AI</span></span>
+                </a>
+
+                <nav id="features-nav" class="home-nav-links" aria-label="Primary navigation">
+                    <a href="index.html" class="home-nav-link">Home</a>
+                    <a href="features.html" class="home-nav-link active" aria-current="page">Features</a>
+                    <a href="about.html" class="home-nav-link">About</a>
+                    <div class="home-nav-actions-mobile">
+                        <a href="index.html?auth=login" class="home-btn home-btn-ghost">Login</a>
+                        <a href="index.html?auth=register" class="home-btn home-btn-gradient">Register</a>
+                    </div>
+                </nav>
+
+                <div class="home-nav-actions">
+                    <a href="index.html?auth=login" class="home-btn home-btn-ghost">Login</a>
+                    <a href="index.html?auth=register" class="home-btn home-btn-gradient">Register</a>
+                </div>
+
+                <button id="features-menu-toggle" class="home-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="features-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <main class="home-main">
+            <!-- Features Page Header -->
+            <section class="features-hero">
+                <div class="home-container">
+                    <a href="index.html" class="features-back-link">&larr; Back to Home</a>
+
+                    <div class="home-hero-grid">
+                        <div class="features-hero-copy">
+                            <span class="home-badge">
+                                <span class="home-badge-dot" aria-hidden="true"></span>
+                                PLATFORM CAPABILITIES
+                            </span>
+
+                            <h1 class="home-title features-title">
+                                Powerful <span class="home-highlight">Features</span> for<br>Multilingual Communication
+                            </h1>
+
+                            <p class="home-description features-description">
+                                Explore every implemented capability inside VoxBridge AI &mdash; powered by local NLLB-200 CPU inference, Tesseract OCR, the Browser Web Speech API, Spring Boot security, and MySQL 8 storage.
+                            </p>
+
+                            <div class="home-hero-ctas features-hero-ctas">
+                                <a href="index.html?auth=register" class="home-btn home-btn-gradient home-btn-lg">
+                                    Get Started
+                                    <span aria-hidden="true">&rarr;</span>
+                                </a>
+                                <a href="index.html" class="home-btn home-btn-outline home-btn-lg">
+                                    Return to Home
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="home-hero-visual subpage-hero-visual" aria-hidden="true">
+                            <div class="globe-stage">
+                                <div class="globe-glow-ring"></div>
+                                <div class="globe-orbit orbit-one"><span class="orbit-node"></span></div>
+                                <div class="globe-orbit orbit-two"><span class="orbit-node node-purple"></span></div>
+                                <div class="globe-sphere">
+                                    <canvas id="features-globe-canvas" class="globe-canvas"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Core Implemented Features Grid -->
+            <section class="home-section features-grid-section" aria-labelledby="features-list-heading">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">BUILT &amp; VERIFIED MODULES</span>
+                        <h2 id="features-list-heading">Everything Inside VoxBridge AI</h2>
+                        <p>Six integrated modules working together across the web frontend, Spring Boot API, Flask AI service, and MySQL database.</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <!-- 1. Text Translation -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 7V5h16v2"/>
+                                    <path d="M9 20h6"/>
+                                    <path d="M12 5v15"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag">NLLB-200 Distilled 600M</span>
+                            <h3>Text Translation</h3>
+                            <p>Translate up to 2,000 characters between any two supported languages using the locally cached Facebook NLLB-200 model running on CPU via Flask.</p>
+                            <ul class="feature-highlights">
+                                <li>Sentence-level splitting with abbreviation and decimal protection</li>
+                                <li>Preserves single newlines and paragraph breaks across chunks</li>
+                                <li>Language swap, live character warnings, <code>Ctrl+Enter</code> shortcut, Copy, Clear &amp; Listen</li>
+                            </ul>
+                        </article>
+
+                        <!-- 2. Voice Translation -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-blue" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="9" y="3" width="6" height="11" rx="3"/>
+                                    <path d="M5 11a7 7 0 0 0 14 0"/>
+                                    <line x1="12" y1="18" x2="12" y2="21"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag tag-blue">Browser Web Speech API</span>
+                            <h3>Voice Translation</h3>
+                            <p>Sequential speech-to-text, NLLB-200 translation, and translated speech playback using the browser's built-in <code>SpeechRecognition</code> and <code>SpeechSynthesis</code> APIs.</p>
+                            <ul class="feature-highlights">
+                                <li>Start/Stop listening controls with live pulsing status (<code>aria-live="polite"</code>)</li>
+                                <li>Editable recognized transcript before sending for translation</li>
+                                <li>Speak Output, Stop Audio, Copy &amp; honest browser/voice compatibility notices</li>
+                            </ul>
+                        </article>
+
+                        <!-- 3. Image OCR Translation -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-purple" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"/>
+                                    <circle cx="8.5" cy="9.5" r="1.5"/>
+                                    <path d="M21 15l-5-5-6 6-2-2-5 5"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag tag-purple">Tesseract OCR + Pillow</span>
+                            <h3>Image Text Extraction &amp; Translation</h3>
+                            <p>Upload PNG, JPEG, WEBP, BMP, or TIFF images (up to 5 MB) to extract printed text in memory via Tesseract OCR and immediately translate it with NLLB-200.</p>
+                            <ul class="feature-highlights">
+                                <li>Keyboard-accessible dropzone with checkerboard transparency preview</li>
+                                <li>File extension, MIME, size &amp; pixel validation without saving raw uploads to disk</li>
+                                <li>English (<code>eng</code>) OCR data installed locally; other scripts require extra packs</li>
+                            </ul>
+                        </article>
+
+                        <!-- 4. 30 Supported Languages -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M2 12h20"/>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag">15 Indian &amp; 15 Foreign</span>
+                            <h3>30 Verified Languages</h3>
+                            <p>Choose source and target languages from a dedicated Language Selection page displaying 30 tokenizer-verified NLLB-200 codes with standalone SVG flags.</p>
+                            <ul class="feature-highlights">
+                                <li>Grouped clearly into Indian (15) and Foreign (15) languages, incl. Karnataka flag</li>
+                                <li>Real-time search by name, native script, or language code</li>
+                                <li>Selected pair persists in <code>sessionStorage</code> and syncs across all three modes</li>
+                            </ul>
+                        </article>
+
+                        <!-- 5. Private Translation History -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-blue" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                                    <path d="M3 3v5h5"/>
+                                    <path d="M12 7v5l3 2"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag tag-blue">MySQL 8 (utf8mb4)</span>
+                            <h3>Translation History</h3>
+                            <p>Every text, voice, and image translation is stored in MySQL 8 with <code>utf8mb4</code> encoding and strictly scoped to the authenticated user account.</p>
+                            <ul class="feature-highlights">
+                                <li>Per-user data isolation enforced by the backend (<code>404</code> for other users' records)</li>
+                                <li>Filter by type (<code>TEXT</code>, <code>VOICE</code>, <code>IMAGE</code>), paginate &amp; inspect via skeleton loading</li>
+                                <li>Focus-trapped detail modal, Copy/Listen &amp; dark in-app delete confirmation modal</li>
+                            </ul>
+                        </article>
+
+                        <!-- 6. Authentication & Personalized Dashboard -->
+                        <article class="home-card feature-detail-card">
+                            <div class="home-card-icon icon-purple" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    <path d="M9 12l2 2 4-4"/>
+                                </svg>
+                            </div>
+                            <span class="feature-tag tag-purple">Spring Security + JWT</span>
+                            <h3>User Auth &amp; Personalized Dashboard</h3>
+                            <p>Protected access powered by BCrypt password hashing and stateless HS256 JWT authentication, opening into a responsive dark workspace tailored to each user.</p>
+                            <ul class="feature-highlights">
+                                <li>Registration, login, logout, show/hide password toggles &amp; inline validation errors</li>
+                                <li>Collapsible mobile dashboard drawer with active language-pair indicator</li>
+                                <li>Live backend/Flask service status indicator &amp; dismissible toast notifications</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Verified Language Coverage Reference -->
+            <section class="home-section home-section-alt" aria-labelledby="features-langs-heading">
+                <div class="home-container">
+                    <div class="home-section-heading">
+                        <span class="home-eyebrow">VERIFIED LANGUAGE BREAKDOWN</span>
+                        <h2 id="features-langs-heading">15 Indian &amp; 15 Foreign Languages</h2>
+                        <p>Every code is verified against the locally cached <code>facebook/nllb-200-distilled-600M</code> tokenizer. OCR and browser speech support depend on local installations and browser voices.</p>
+                    </div>
+
+                    <div class="home-coverage-grid">
+                        <div class="home-coverage-card">
+                            <div class="coverage-count">15</div>
+                            <h3>Indian Languages</h3>
+                            <ul class="coverage-pill-list" aria-label="Supported Indian languages">
+                                <li class="coverage-pill">Kannada</li>
+                                <li class="coverage-pill">Hindi</li>
+                                <li class="coverage-pill">Telugu</li>
+                                <li class="coverage-pill">Tamil</li>
+                                <li class="coverage-pill">Malayalam</li>
+                                <li class="coverage-pill">Marathi</li>
+                                <li class="coverage-pill">Bengali</li>
+                                <li class="coverage-pill">Gujarati</li>
+                                <li class="coverage-pill">Punjabi</li>
+                                <li class="coverage-pill">Urdu</li>
+                                <li class="coverage-pill">Assamese</li>
+                                <li class="coverage-pill">Odia</li>
+                                <li class="coverage-pill">Kashmiri</li>
+                                <li class="coverage-pill">Manipuri</li>
+                                <li class="coverage-pill">Maithili</li>
+                            </ul>
+                        </div>
+                        <div class="home-coverage-card">
+                            <div class="coverage-count purple">15</div>
+                            <h3>Foreign Languages</h3>
+                            <ul class="coverage-pill-list foreign" aria-label="Supported Foreign languages">
+                                <li class="coverage-pill">English</li>
+                                <li class="coverage-pill">Spanish</li>
+                                <li class="coverage-pill">French</li>
+                                <li class="coverage-pill">German</li>
+                                <li class="coverage-pill">Arabic</li>
+                                <li class="coverage-pill">Chinese</li>
+                                <li class="coverage-pill">Japanese</li>
+                                <li class="coverage-pill">Korean</li>
+                                <li class="coverage-pill">Portuguese</li>
+                                <li class="coverage-pill">Russian</li>
+                                <li class="coverage-pill">Italian</li>
+                                <li class="coverage-pill">Dutch</li>
+                                <li class="coverage-pill">Turkish</li>
+                                <li class="coverage-pill">Indonesian</li>
+                                <li class="coverage-pill">Thai</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <p class="features-honest-note">
+                        <strong>Transparency note:</strong> Voice translation runs sequentially (speech-to-text &rarr; translation &rarr; text-to-speech), not as simultaneous live interpretation. Image OCR currently has English (<code>eng</code>) language data installed locally.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="home-section">
+                <div class="home-container">
+                    <div class="features-cta-card">
+                        <div>
+                            <span class="home-eyebrow">START TRANSLATING</span>
+                            <h2>Ready to Try VoxBridge AI?</h2>
+                            <p>Create an account or sign in to choose your languages and start using text, voice, and image OCR translation.</p>
+                        </div>
+                        <div class="features-cta-actions">
+                            <a href="index.html?auth=register" class="home-btn home-btn-gradient home-btn-lg">Create Account &rarr;</a>
+                            <a href="index.html?auth=login" class="home-btn home-btn-outline home-btn-lg">Login</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="home-footer">
+            <div class="home-container home-footer-inner">
+                <div class="home-footer-brand">
+                    <div class="home-brand">
+                        <span class="home-brand-mark small" aria-hidden="true">
+                            <svg viewBox="0 0 28 28" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1">
+                                <circle cx="14" cy="14" r="10"/>
+                                <path d="M4 14h20"/>
+                                <path d="M14 4c3 3 4.5 6.5 4.5 10s-1.5 7-4.5 10c-3-3-4.5-6.5-4.5-10S11 7 14 4z"/>
+                            </svg>
+                        </span>
+                        <span class="home-brand-text">VoxBridge <span>AI</span></span>
+                    </div>
+                    <p>MCA Academic Project &mdash; Real-Time Multilanguage Speech-to-Speech Communication System.</p>
+                </div>
+
+                <div class="home-footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="features.html" aria-current="page">Features</a>
+                    <a href="index.html#home-languages">Languages</a>
+                    <a href="about.html">About</a>
+                    <a href="index.html?auth=login">Login</a>
+                    <a href="index.html?auth=register">Register</a>
+                </div>
+            </div>
+            <div class="home-container home-footer-bottom">
+                <span>VoxBridge AI &middot; Local NLLB-200 + Spring Boot + Flask + MySQL 8</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/globe.js"></script>
+    <script src="js/features.js"></script>
+</body>
+</html>

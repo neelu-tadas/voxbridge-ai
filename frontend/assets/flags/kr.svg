@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#FFFFFF"/>
+  <g transform="translate(450,300) rotate(-33.69)">
+    <!-- Taegeuk -->
+    <circle r="150" fill="#CD2E3A"/>
+    <path d="M-150,0 A150,150 0 0,0 150,0 A75,75 0 0,0 0,0 A75,75 0 0,1 -150,0 Z" fill="#0047A0"/>
+  </g>
+  <!-- Top-left: Geon (3 solid bars) -->
+  <g transform="translate(225,150) rotate(-56.31)" fill="#000000">
+    <rect x="-75" y="-38" width="150" height="22"/>
+    <rect x="-75" y="-11" width="150" height="22"/>
+    <rect x="-75" y="16" width="150" height="22"/>
+  </g>
+  <!-- Bottom-right: Gon (3 broken bars) -->
+  <g transform="translate(675,450) rotate(-56.31)" fill="#000000">
+    <rect x="-75" y="-38" width="66" height="22"/><rect x="9" y="-38" width="66" height="22"/>
+    <rect x="-75" y="-11" width="66" height="22"/><rect x="9" y="-11" width="66" height="22"/>
+    <rect x="-75" y="16" width="66" height="22"/><rect x="9" y="16" width="66" height="22"/>
+  </g>
+  <!-- Top-right: Gam (broken, solid, broken) -->
+  <g transform="translate(675,150) rotate(56.31)" fill="#000000">
+    <rect x="-75" y="-38" width="66" height="22"/><rect x="9" y="-38" width="66" height="22"/>
+    <rect x="-75" y="-11" width="150" height="22"/>
+    <rect x="-75" y="16" width="66" height="22"/><rect x="9" y="16" width="66" height="22"/>
+  </g>
+  <!-- Bottom-left: Ri (solid, broken, solid) -->
+  <g transform="translate(225,450) rotate(56.31)" fill="#000000">
+    <rect x="-75" y="-38" width="150" height="22"/>
+    <rect x="-75" y="-11" width="66" height="22"/><rect x="9" y="-11" width="66" height="22"/>
+    <rect x="-75" y="16" width="150" height="22"/>
+  </g>
+</svg>

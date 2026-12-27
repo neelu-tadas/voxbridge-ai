@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#006C35"/>
+  <!-- Stylized Shahada inscription bars and sword emblem -->
+  <g fill="#FFFFFF">
+    <path d="M225,205 h44 v62 h-18 v-44 h-26 z M284,200 h18 v67 h-18 z M318,215 h74 v18 h-26 v34 h-18 v-34 h-30 z M412,200 h18 v48 h36 v-32 h18 v50 h-72 z M502,204 h18 v44 h38 v-44 h18 v63 h-74 z M594,200 h18 v67 h-18 z M628,215 h48 v18 h-30 v34 h-18 z"/>
+    <rect x="240" y="286" width="420" height="10" rx="5" opacity="0.9"/>
+    <rect x="285" y="180" width="60" height="8" rx="4" opacity="0.85"/>
+    <rect x="465" y="180" width="90" height="8" rx="4" opacity="0.85"/>
+    <!-- Sword -->
+    <path d="M230,368 h390 l38,14 l-38,14 h-390 z"/>
+    <rect x="605" y="348" width="14" height="68" rx="4"/>
+    <rect x="619" y="375" width="46" height="14" rx="5"/>
+  </g>
+</svg>

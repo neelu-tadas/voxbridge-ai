@@ -1,0 +1,14 @@
+# Pinned to the versions already installed in the local Python 3.12.3 environment.
+# Do NOT reinstall or upgrade torch/transformers unnecessarily on limited RAM/disk.
+Flask==2.2.5
+Werkzeug==2.3.8
+torch==2.14.1
+transformers==5.18.0
+huggingface_hub==1.33.0
+sentencepiece==0.2.2
+tokenizers==0.23.2
+safetensors==0.8.0
+pytesseract==0.3.13
+Pillow==10.3.0
+numpy==1.26.4
+waitress==2.1.2
